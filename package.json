@@ -1,0 +1,16 @@
+{
+  "name": "taskpilot-sandbox",
+  "version": "1.0.0",
+  "description": "A small calculator module with a Jest test suite.",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
