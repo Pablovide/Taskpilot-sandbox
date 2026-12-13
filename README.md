@@ -5,7 +5,7 @@ A small JavaScript calculator module with a Jest test suite.
 ## Project structure
 
 ```
-src/calculator.js        # add() and multiply(), written as ES modules
+src/calculator.js        # add(), multiply(), subtract(), divide(), power() and sqrt(), written as ES modules
 test/calculator.test.js  # Jest tests for the calculator
 babel.config.js          # Lets Jest load the ES module source
 ```
@@ -25,10 +25,14 @@ npm test
 ## Usage
 
 ```js
-import { add, multiply } from './src/calculator.js';
+import { add, multiply, subtract, divide, power, sqrt } from './src/calculator.js';
 
 add(2, 3);      // 5
 multiply(2, 3); // 6
+subtract(5, 3); // 2
+divide(6, 3);   // 2 (NaN when dividing by 0)
+power(2, 3);    // 8
+sqrt(9);        // 3 (NaN for negative numbers)
 ```
 
 ## Testing
