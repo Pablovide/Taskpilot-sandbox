@@ -4,7 +4,8 @@
   "description": "A small calculator module with a Jest test suite.",
   "main": "src/calculator.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "calc": "node src/cli.js"
   },
   "license": "ISC",
   "devDependencies": {
