@@ -49,6 +49,22 @@ ES module syntax (20.19+ or 22.7+). On an unknown operation, a wrong number of
 arguments or a non-numeric argument it prints `Error: ...` and a usage line to
 stderr and exits with code 1. Results go to stdout with exit code 0.
 
+## Desktop GUI
+
+A Tauri app in `src-tauri/` with a static frontend in `ui/` (keypad, keyboard
+input and session history). It needs the [Tauri prerequisites](https://tauri.app/start/prerequisites/)
+(Rust and platform libraries).
+
+```bash
+npm install
+npm run gui         # run the app in development
+npm run gui:build   # build bundles for the current OS
+```
+
+`npm run prepare:ui` (run automatically) copies `src/calculator.js` to
+`ui/calculator.js`. Division by zero and sqrt of a negative show `NaN`.
+Keyboard: digits, `.`, `+ - * / ^`, `r` (square root), `Enter` (equals), `Esc` (clear).
+
 ## Testing
 
 The tests use [Jest](https://jestjs.io/). The source uses ES module `export`

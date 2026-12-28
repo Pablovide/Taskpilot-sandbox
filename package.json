@@ -5,13 +5,17 @@
   "main": "src/calculator.js",
   "scripts": {
     "test": "jest",
-    "calc": "node src/cli.js"
+    "calc": "node src/cli.js",
+    "prepare:ui": "node -e \"require('fs').copyFileSync('src/calculator.js','ui/calculator.js')\"",
+    "gui": "tauri dev",
+    "gui:build": "tauri build"
   },
   "license": "ISC",
   "devDependencies": {
     "@babel/core": "^8.1.5",
     "@babel/preset-env": "^8.1.5",
     "babel-jest": "^30.5.2",
-    "jest": "^30.5.2"
+    "jest": "^30.5.2",
+    "@tauri-apps/cli": "^2"
   }
 }

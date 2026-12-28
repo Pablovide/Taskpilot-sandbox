@@ -1,0 +1,63 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #222;
+  color: #eee;
+}
+
+main {
+  padding: 12px;
+}
+
+.pending {
+  min-height: 1.2em;
+  text-align: right;
+  color: #999;
+}
+
+.display {
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 8px;
+  background: #111;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.keypad button {
+  font-size: 1.2rem;
+  padding: 14px 0;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: #eee;
+  cursor: pointer;
+}
+
+.keypad button:hover {
+  background: #555;
+}
+
+.keypad .wide {
+  grid-column: span 2;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+#history {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 140px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Calculator",
+  "version": "1.0.0",
+  "identifier": "com.taskpilot.calculator",
+  "build": {
+    "frontendDist": "../ui",
+    "beforeDevCommand": "npm run prepare:ui",
+    "beforeBuildCommand": "npm run prepare:ui"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Calculator",
+        "width": 360,
+        "height": 640
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "app", "dmg", "deb", "appimage"]
+  }
+}
